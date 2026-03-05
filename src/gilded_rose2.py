@@ -54,7 +54,7 @@ class NormalItem(item, interfaz):
           self.quality = 0
 
 
-      def update_quality(self):
+    def update_quality(self):
           
           if self.sell_in > 0:
               self.setQuality(-1)
